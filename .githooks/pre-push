@@ -1,0 +1,9 @@
+#!/bin/sh
+root=$(git rev-parse --show-toplevel) || exit 1
+if command -v python >/dev/null 2>&1; then
+  exec python "$root/.githooks/check_public.py" push
+elif command -v py >/dev/null 2>&1; then
+  exec py -3 "$root/.githooks/check_public.py" push
+fi
+echo "Python 3 is required for the privacy check." >&2
+exit 1

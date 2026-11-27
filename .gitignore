@@ -1,0 +1,19 @@
+# This repository publishes interview documents only.
+/*
+!/*.md
+!/image/
+!/.gitignore
+!/.githooks/
+!/.gitattributes
+
+# Private material must stay local, including future exports.
+/.env*
+/.privacy-markers.json
+/简历/
+/面试题/
+/项目学习/
+/output/
+/tmp/
+/随机刷题/
+*简历*.md
+*个人信息*.md
